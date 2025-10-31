@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bootstrap Navigation Bar with Dropdown</title>
+  <!-- Add Bootstrap CSS link -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+<!-- Add Bootstrap JS -->
+<!-- <link rel="stylesheet" href="style.css " /> -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <img class="navbar-brand" src="./psg_tech_logo.png">Menu</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">About PSG iTech</a>
+      </li>
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          About conference
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="./conference.html">Conference details</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Call for paper</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Manuscript preparation</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="./conference_tracks.html">Conference Tracks</a>
+          
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Keynote speakers</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Conference Schedule</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Organizers</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Contact details</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Add Bootstrap JS scripts (jQuery and Popper.js) -->
+
+
+</body>
+</html>
+<style>
+  .navbar{
+    background-color: black;
+  }
+</style>
+

@@ -1,0 +1,288 @@
+/* .logo{
+/* display: block;
+margin-left: auto;
+margin-right: auto; */
+/* width: 100vw;
+padding-left: 15%; */
+.heading{
+    font-style: normal;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-content: center;
+}
+
+.college{
+    /* margin-left: 10px; */
+    padding-left: 2%;
+    font-family: 'montserrat';
+    /* color-scheme: light; */
+    scroll-behavior: smooth;
+}
+        
+
+    .logo-container{
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    }
+    .logo{
+        align-items: center;
+    }
+/* header{
+    background-color: aqua;
+} */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background-color: darkblue;
+    height: 50px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+li {
+    padding: 0 20px;  }
+
+li a {
+    color: whitesmoke;
+    text-decoration:none;
+    display: block;
+    line-height: 50px;
+    transition: background-color 0.3s ease;
+    padding-top: 2%;
+    font-family: lumanosimo;
+}
+.img{
+    height: 50%;
+    width:50%;
+    
+    padding-top: 2%;
+    padding-left: 25%;
+}
+
+li a:hover {
+    background-color:blue;
+}
+/* Search Box Styles */
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input[type="text"] {
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.search-box button {
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #333;
+}
+
+
+/* .fade-in {
+    opacity: 0;
+    transition: transparent 10s ease;
+}
+
+.fade-in.show-text {
+    opacity: 1;
+} */
+
+.theme{
+    text-align: center;
+    padding-top: 10%;
+    scroll-behavior: smooth;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* font-size: 72px; */
+    font-weight: bold;
+    background: linear-gradient(45deg,violet,blue,green);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+}
+/* .theme{
+    /* background-image: url(polygonal-technological-elements-transparent-background_1035-7109.webp); */
+
+    .date{
+        font-style: italic;
+        background: linear-gradient(45deg,violet,blue,green);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+
+    }
+/* DROPDOWN MENU */
+.services {
+    position: relative; 
+    cursor: pointer;
+    padding: 12 px;
+    font-size: 16 px;
+}
+
+.dropdown {
+    background-color: blue;
+    padding: 1em 0;
+    /* position: absolute; WITH RESPECT TO PARENT */
+    display: none;
+    border-radius: 8px;
+    top: 35px;
+    width:fit-content;
+    transition: opacity 0.3s, transform 0.3s;
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    text-decoration: underline;
+}
+.drpbtn{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown li + li {
+    margin-top: 10px;
+}
+
+.dropdown li {
+    padding: 0.5em 1em;
+    width: 6em;
+    text-align: center;
+}
+
+.dropdown li:hover {
+    background-color: blue;
+}
+
+.services:hover .dropdown {
+    display:flexbox;
+}
+html{
+    background-color:white;
+}
+/* .design{
+    background-color: darkblue;
+} */
+.dates {
+    background: linear-gradient(45deg,violet,darkblue,green);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-family: 'Poppins', sans-serif;
+}
+    
+/* .table{
+background-color: darkblue;
+} */
+/* Reset button default styles */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Style the button container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Style individual buttons */
+button {
+    background-image: linear-gradient(navy,blue);
+
+    color: white;
+    margin: 0 20px;
+    cursor: pointer;
+    /* border-radius: 20px; */
+    line-break: auto;
+}
+
+/* Apply hover effect on buttons */
+button:hover {
+    background-color: blue;
+}
+
+/* Style the last button differently */
+button:last-child {
+    background-color: blue;
+}
+
+button:last-child:hover {
+    background-color: #d32f2f;
+}
+/* .bottom{ */
+
+/* align:center;
+    /* color: aliceblue;
+    background-color: blue; */
+.conf{
+    /* text-align: left; */
+    /* padding-right: 34 em; */
+    width: 50%;
+    margin: 0 auto;
+    padding-right: 35%;
+    font-family: 'Montserrat', sans-serif;
+font-family: 'Raleway', sans-serif;
+
+}
+.conf p {
+    text-align: left;
+}
+.call{
+    width: 50%;
+    margin: 0 auto;
+    padding-right: 35%;
+    font-family: 'Montserrat', sans-serif;
+font-family: 'Raleway', sans-serif;
+
+}
+
+.call p{
+    text-align: left;
+}
+.h{
+    padding-left: 10%;
+    background: linear-gradient(45deg,darkblue, violet,purple);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.aboutconf{
+    /* padding-left: 10%; */
+    background: linear-gradient(45deg,darkblue, violet,purple);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+}
+.mans{
+    font-family: 'Montserrat', sans-serif;
+font-family: 'Raleway', sans-serif;
+width: 50%;
+    margin: 0 auto;
+    padding-right: 35%;
+    
+}

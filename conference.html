@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css " />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:wght@300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,200&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,200;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Raleway&display=swap" rel="stylesheet">
+
+    <title>ICSSEECC'24</title>
+</head>
+<style>
+    .heading{
+        text-align: center;
+        /* padding-top: 3%; */
+        scroll-behavior: smooth;
+        /* background-color: aqua; */
+        /* font-style: italic; */
+        
+    }
+    .college{
+        color: black;
+    }
+    .heading{
+        color:black;
+    }
+    .conf{
+    /* text-align: left; */
+    /* padding-right: 34 em; */
+    width: 50%;
+    margin: 0 auto;
+    padding-right: 35%;
+    font-family: 'Montserrat', sans-serif;
+font-family: 'Raleway', sans-serif;
+
+}
+.conf p {
+    text-align: left;
+}
+.college{
+    /* margin-left: 10px; */
+    padding-left: 2%;
+    font-family: 'montserrat';
+    /* color-scheme: light; */
+    scroll-behavior: smooth;
+}
+.logo-container{
+    display: flex;
+    align-items: center;
+    padding-left: 25%;
+    }
+    nav {
+    background-color: darkblue;
+    height: 50px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+li {
+    padding: 0 20px;  }
+
+li a {
+    color: whitesmoke;
+    text-decoration:none;
+    display: block;
+    line-height: 50px;
+    transition: background-color 0.3s ease;
+    padding-top: 2%;
+    font-family: lumanosimo;
+}
+li a:hover {
+    background-color:blue;
+}
+/* Search Box Styles */
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input[type="text"] {
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.search-box button {
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #333;
+}
+.dropdown {
+    background-color: blue;
+    padding: 1em 0;
+    /* position: absolute; WITH RESPECT TO PARENT */
+    display: none;
+    border-radius: 8px;
+    top: 35px;
+    width:fit-content;
+}
+
+.dropdown li + li {
+    margin-top: 10px;
+}
+
+.dropdown li {
+    padding: 0.5em 1em;
+    width: 6em;
+    text-align: center;
+}
+
+.dropdown li:hover {
+    background-color: blue;
+}
+
+.services:hover .dropdown {
+    display: block;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Style the button container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Style individual buttons */
+button {
+    background-image: linear-gradient(navy,blue);
+
+    color: white;
+    margin: 0 20px;
+    cursor: pointer;
+    /* border-radius: 20px; */
+    line-break: auto;
+}
+
+/* Apply hover effect on buttons */
+button:hover {
+    background-color: blue;
+}
+
+/* Style the last button differently */
+button:last-child {
+    background-color: blue;
+}
+
+button:last-child:hover {
+    background-color: #d32f2f;
+}
+p{
+    line-height: 250%;
+    
+    text-align: center;
+    
+
+}
+/* p p{
+    display: inline-block;
+} */
+
+.aboutconf{
+    font-weight: bold;
+    background: linear-gradient(45deg,darkblue,violet);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+</style>
+    <li class="design">
+    <header>
+        <div class="logo-container">
+        <img clas="logo"src="psg_tech_logo.png" alt="college logo">
+        <h4 class="college" >PSG INSTITUTE OF TECHNOLOGY AND APPLIED RESEARCH<br>Avinashi-Salem bypass road, Neelambur, Coimbatore-642012.</h4><br>
+    </header>
+        <h3 class="heading">International Conference on Smart Systems for Electrical, Electronics,<br>
+            Communication and Computer Engineering IC(SEC) 2 - 2024, Coimbatore, India</h3>
+        </li>
+        <nav>
+            <ul>
+        <li><a href="./wd.html">Home</a></li>
+        <li><a href="about_psgitech.html">About PSG iTech</a></li>
+        <li class="services"><a href="./conference.html">About Conference</a>
+            <ul class="dropdown">
+                <li><a href="call_paper.html">Call for paper</a></li>
+                <li><a href="./manuscript.html">Manuscript preparation</a></li>
+                <li><a href="tracks.html">Conference Tracks</a></li>
+                <!-- <li><a href="/">Dropdown 3</a></li> -->
+                <!-- <li><a href="/">Dropdown 4</a></li> -->
+            </ul>
+    
+        </li>
+        <li><a href="#">Keynote Speakers</a></li>
+        <li><a href="#">Conference schedule</a></li>
+        <li><a href="#">Organizers</a></li>
+        <li><a href="./contacts.html">Contact us</a></li>
+        <li class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </li>
+            </ul>
+</nav>
+<body>
+    <div class="conf">
+    <h3 class="aboutconf">About the conference</h3>
+    <p>Resources are highly connected, creating connections between man, machine, and the Internet,
+        leading to the creation of new environments that allow for apparent productivity, power, and
+        higher profitability. The data from the sensors help one to visualise the state of affairs, in which
+        they derive the benefit of anticipating human needs based on the information collected on each
+        item or device. These smart systems not only collect data from where they are but also make
+        decisions without human intervention. Smart System is used in our daily lives to open the door
+        
+        without keys; on card IDs, automatic locks, automated discovery systems, payment system;
+        animal tracking, access control, payment methods, offline Internet cards, anti-theft devices,
+        column reader, etc. IoT building blocks will come from web-enabled devices, provide common
+        forums to contact, and develop new applications to capture new users.
+        Emerging technologies such as the Internet of Things shape our lives and disrupt traditional
+        businesses at an unprecedented rate of change in history. Empowered by an apparent increase in
+        computer power and any data availability, machines quickly learn to put people in certain places.
+        This “intelligence” travels from central server farms to devices and objects that will quickly
+        become part of our daily lives. These devices will negotiate their way into our world through
+        “smart agreements” without significant human intervention. As billions of devices, services, and
+        systems connect, we see consumers benefit from improved living conditions and companies
+        more efficiently as they reduce their operating costs and increase their asset usage.
+        This clearly highlights the necessity to focus on the smart systems in the integration of the fields
+        like electrical, electronics, and computer engineering. This can be visualised in all the field of
+        engineering and technology. It is completely evident in the applications like Home Automation,
+        Wearables, Health Care, Smart Farming, Supply Chain, Smart City and so on. All these have
+        made it mandatory, the exchange of ideas and thought for making the systems smart and hence a
+        smarter globe.</p>
+    </div>
+</body>
